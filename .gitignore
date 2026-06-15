@@ -1,0 +1,62 @@
+# Dependencias
+node_modules/
+
+# Archivos compilados
+dist/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Cobertura de pruebas
+coverage/
+
+# Archivos temporales
+tmp/
+temp/
+
+# Cache
+.cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración de VS Code
+.vscode/
+
+# Archivos de JetBrains
+.idea/
+
+# MongoDB
+*.mongodb
+
+# Archivos de pruebas
+.nyc_output/
+
+# Archivos generados por nodemon
+nodemon.json
+
+# Archivos de configuración local
+*.local
+
+# Package lock (opcional)
+# package-lock.json
+
+# Yarn
+.yarn/
+.pnp.*

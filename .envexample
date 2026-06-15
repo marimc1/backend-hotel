@@ -1,0 +1,2 @@
+PORT=[Aqui agregar el puerto]
+MONGO_URI=mongodb://[agregar usuario del db]localhost: [agregar contraseña]27017/[agregar nombre de la db]
